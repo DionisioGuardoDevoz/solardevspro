@@ -1,0 +1,620 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Energía Solar – El Poder del Sol</title>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Nunito:wght@300;400;600;700;800&display=swap" rel="stylesheet"/>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet"/>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+  <link rel="stylesheet" href="/assets/css/styles.css">
+</head>
+<body>
+
+<!-- NAVBAR O MENU PRINCIPAL-->
+<nav class="navbar" id="navbar">
+  <a href="#inicio" class="navbar-logo">
+    <div class="logo-icon">☀️</div>
+    <div class="logo-text">Solar<span>DevsPro</span></div>
+  </a>
+  <button class="hamburger" id="hamburger" aria-label="Menú"><span></span><span></span><span></span></button>
+  <div class="navbar-menu" id="nav-menu">
+    <a href="#inicio" class="active">Inicio</a>
+    <a href="#que-es">¿Qué es?</a>
+    <a href="#como-se-obtiene">¿Cómo se obtiene?</a>
+    <a href="#tipos">Tipos</a>
+    <a href="#ventajas">Ventajas</a>
+    <a href="#aplicaciones">Aplicaciones</a>
+  </div>
+</nav>
+
+<!-- HERO O SLIDER-->
+<section id="inicio">
+  <div class="hero-slides">
+    <div class="hero-slide active"></div><div class="hero-slide"></div>
+    <div class="hero-slide"></div><div class="hero-slide"></div>
+  </div>
+
+  <div class="hero-content">
+    <div class="hero-phrase visible" id="phrase-0">
+      <div class="tag">⚡ Energía del Futuro</div>
+      <h1>El Sol es nuestra<br><span>mayor fuente</span><br>de energía</h1>
+      <p>Ilimitada, limpia y disponible cada día. La energía solar transforma la luz del sol en electricidad para un mundo más sostenible.</p>
+      <a href="#que-es" class="btn-hero">Descubre más →</a>
+    </div>
+
+    <div class="hero-phrase" id="phrase-1">
+      <div class="tag">🌱 Planeta Verde</div>
+      <h1>Cero emisiones,<br><span>máximo impacto</span><br>positivo</h1>
+      <p>Adoptar energía solar reduce drásticamente la huella de carbono y protege el ecosistema para las generaciones futuras.</p>
+      <a href="#ventajas" class="btn-hero">Ver ventajas →</a>
+    </div>
+
+    <div class="hero-phrase" id="phrase-2">
+      <div class="tag">🔆 Tecnología Limpia</div>
+      <h1>Paneles que<br><span>convierten luz</span><br>en vida</h1>
+      <p>Los sistemas fotovoltaicos modernos alcanzan eficiencias superiores al 23%, alimentando hogares, industrias y ciudades enteras.</p>
+      <a href="#tipos" class="btn-hero">Ver tipos →</a>
+    </div>
+
+    <div class="hero-phrase" id="phrase-3">
+      <div class="tag">🏙️ Ciudades Solares</div>
+      <h1>Un futuro<br><span>100% renovable</span><br>es posible</h1>
+      <p>Desde tejados residenciales hasta granjas solares de megavatios, la revolución energética ya está aquí.</p>
+      <a href="#aplicaciones" class="btn-hero">Ver aplicaciones →</a>
+    </div>
+  </div>
+
+  <button class="hero-arrow prev" id="hero-prev"><i class="fas fa-chevron-left"></i></button>
+  <button class="hero-arrow next" id="hero-next"><i class="fas fa-chevron-right"></i></button>
+  <div class="hero-dots">
+    <button class="hero-dot active" data-slide="0"></button>
+    <button class="hero-dot" data-slide="1"></button>
+    <button class="hero-dot" data-slide="2"></button>
+    <button class="hero-dot" data-slide="3"></button>
+  </div>
+  <div class="hero-scroll"><div class="scroll-line"></div><span>SCROLL</span></div>
+</section>
+
+<!-- QUICK BAR -->
+<div class="quick-bar">
+  <a href="#dashboard"><i class="fas fa-chart-line"></i><span class="qb-label"> Dashboard</span><span class="qb-label-short"> Stats</span></a>
+  <a href="#dashboard-renovable"><i class="fas fa-chart-bar"></i><span class="qb-label"> Producción</span><span class="qb-label-short"> Gráficas</span></a>
+  <a href="#calculadora"><i class="fas fa-calculator"></i><span class="qb-label"> Calculadora</span><span class="qb-label-short"> Calc</span></a>
+  <a href="#calc-renovable"><i class="fas fa-leaf"></i><span class="qb-label"> Renovable</span><span class="qb-label-short"> Renov.</span></a>
+  <a href="#componentes"><i class="fas fa-solar-panel"></i><span class="qb-label"> Componentes</span><span class="qb-label-short"> Comp.</span></a>
+</div>
+
+<!-- QUÉ ES -->
+<section id="que-es" class="section">
+  <div class="section-header reveal">
+    <span class="eyebrow">Fundamentos</span>
+    <h2>¿Qué es la <span>Energía Solar</span>?</h2>
+    <p>La energía más abundante del planeta, aprovechada por la humanidad desde hace siglos y hoy transformada por la tecnología.</p>
+  </div>
+  <div class="content-grid reveal">
+    <div class="content-img">
+      <img src="/assets/imagenes/panel8.jpg" alt="Panel solar" loading="lazy"/>
+      <div class="img-badge">⚡ Fotovoltaica</div>
+    </div>
+    <div class="content-text">
+      <h3>La Luz del Sol<br>Como Electricidad</h3>
+      <p>La energía solar es la radiación electromagnética emitida por el Sol que puede ser convertida en electricidad o calor mediante tecnologías especializadas.</p>
+      <p>El Sol emite cada segundo más de <strong>3.8 × 10²⁶ joules</strong> de energía. La Tierra recibe en una hora más energía solar de la que la humanidad consume en un año entero.</p>
+      <p>Gracias al <strong>efecto fotovoltaico</strong>, descubierto por Edmond Becquerel en 1839, los semiconductores de silicio pueden convertir fotones de luz en corriente eléctrica directa (DC).</p>
+      <ul class="highlight-list">
+        <li><div class="icon"><i class="fas fa-check"></i></div> Fuente inagotable durante los próximos 5.000 millones de años</li>
+        <li><div class="icon"><i class="fas fa-check"></i></div> Produce electricidad sin combustión ni emisiones directas</li>
+        <li><div class="icon"><i class="fas fa-check"></i></div> Disponible en cualquier región del planeta con luz solar</li>
+        <li><div class="icon"><i class="fas fa-check"></i></div> Tecnología en constante evolución con costos descendentes</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- CÓMO SE OBTIENE -->
+<section id="como-se-obtiene" class="section">
+  <div class="section-header reveal">
+    <span class="eyebrow">Proceso</span>
+    <h2>¿Cómo se <span>Obtiene</span>?</h2>
+    <p>Del fotón a la toma de corriente: el recorrido completo de la energía solar desde el sol hasta tu hogar.</p>
+  </div>
+  <div class="steps-grid reveal">
+    <div class="step-card"><div class="step-num">01</div><div class="step-icon">☀️</div><h4>Radiación Solar</h4><p>El Sol emite fotones que viajan 150 millones de km en ~8 minutos hasta llegar a los paneles.</p></div>
+    <div class="step-card"><div class="step-num">02</div><div class="step-icon">⚡</div><h4>Captación Fotovoltaica</h4><p>Las células de silicio absorben los fotones y liberan electrones, generando corriente continua (DC).</p></div>
+    <div class="step-card"><div class="step-num">03</div><div class="step-icon">🔄</div><h4>Inversión de Corriente</h4><p>El inversor transforma la corriente DC en corriente alterna (AC), compatible con la red eléctrica.</p></div>
+    <div class="step-card"><div class="step-num">04</div><div class="step-icon">🔋</div><h4>Almacenamiento</h4><p>El excedente se almacena en baterías de litio o se inyecta a la red eléctrica pública.</p></div>
+    <div class="step-card"><div class="step-num">05</div><div class="step-icon">🏠</div><h4>Distribución y Uso</h4><p>La energía llega lista al hogar, empresa o ciudad para alimentar cualquier dispositivo eléctrico.</p></div>
+  </div>
+  <div class="reveal" style="max-width:1000px;margin:60px auto 0;border-radius:var(--br);overflow:hidden;box-shadow:var(--sl)">
+    <img src="/assets/imagenes/Obtener_EnergiaSolar.jpg" alt="Instalación de paneles" loading="lazy" style="width:100%;height:380px;object-fit:cover"/>
+  </div>
+</section>
+
+<!-- TIPOS -->
+<section id="tipos" class="section">
+  <div class="section-header reveal">
+    <span class="eyebrow">Clasificación</span>
+    <h2><span>Tipos</span> de Energía Solar</h2>
+    <p>Existen diferentes tecnologías para aprovechar el sol, cada una optimizada para distintas aplicaciones y condiciones.</p>
+  </div>
+  <div class="tipos-grid reveal">
+    <div class="tipo-card"><img src="/assets/imagenes/solartermica1.jpg" alt="FV" loading="lazy"/><div class="tipo-card-body"><div class="tipo-badge fotovoltaica">Fotovoltaica</div><h4>Solar Fotovoltaica (FV)</h4><p>Convierte la luz solar en electricidad mediante células semiconductoras de silicio.</p></div></div>
+    <div class="tipo-card"><img src="/assets/imagenes/solartermica4.jpg" alt="Térmica" loading="lazy"/><div class="tipo-card-body"><div class="tipo-badge termica">Térmica</div><h4>Solar Térmica</h4><p>Captura el calor del sol para calentar agua o fluidos. Ideal para agua sanitaria y calefacción.</p></div></div>
+    <div class="tipo-card"><img src="/assets/imagenes/csp.jpeg" alt="CSP" loading="lazy"/><div class="tipo-card-body"><div class="tipo-badge concentrada">Concentrada</div><h4>Solar de Concentración (CSP)</h4><p>Usa espejos para concentrar la radiación solar y generar vapor que mueve turbinas eléctricas.</p></div></div>
+    <div class="tipo-card"><img src="/assets/imagenes/solarhibrida.jpeg" alt="Híbrida" loading="lazy"/><div class="tipo-card-body"><div class="tipo-badge hibrida">Híbrida</div><h4>Solar Híbrida</h4><p>Combina energía fotovoltaica con otras fuentes para garantizar suministro continuo las 24 horas.</p></div></div>
+  </div>
+</section>
+
+<!-- VENTAJAS -->
+<section id="ventajas" class="section">
+  <div class="section-header reveal">
+    <span class="eyebrow">Beneficios</span>
+    <h2><span>Ventajas</span> de la Energía Solar</h2>
+    <p>Más allá del ahorro económico, la energía solar ofrece beneficios ambientales, sociales y tecnológicos transformadores.</p>
+  </div>
+  <div class="ventajas-wrap reveal">
+    <div class="ventajas-img"><img src="/assets/imagenes/PlanetaSol_II.png" alt="Naturaleza" loading="lazy"/></div>
+    <div class="ventajas-list">
+      <div class="ventaja-item"><div class="v-icon">💰</div><h5>Ahorro Económico</h5><p>Reduce hasta un 90% la factura eléctrica y recupera la inversión en 5–8 años.</p></div>
+      <div class="ventaja-item"><div class="v-icon">🌍</div><h5>Cero Emisiones</h5><p>No emite CO₂ durante la operación, combatiendo directamente el cambio climático.</p></div>
+      <div class="ventaja-item"><div class="v-icon">🔧</div><h5>Bajo Mantenimiento</h5><p>Los sistemas solares son silenciosos y requieren mínimo mantenimiento por 25+ años.</p></div>
+      <div class="ventaja-item"><div class="v-icon">⚡</div><h5>Independencia Energética</h5><p>Reduce la dependencia de la red eléctrica y protege contra subidas de tarifas.</p></div>
+      <div class="ventaja-item"><div class="v-icon">🏘️</div><h5>Valoriza tu Propiedad</h5><p>Un sistema solar puede aumentar el valor inmobiliario entre un 4% y un 14%.</p></div>
+      <div class="ventaja-item"><div class="v-icon">🌐</div><h5>Escalable y Modular</h5><p>Desde un panel residencial hasta granjas de cientos de megavatios; crece contigo.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- APLICACIONES -->
+<section id="aplicaciones" class="section">
+  <div class="section-header reveal">
+    <span class="eyebrow">Usos del Mundo Real</span>
+    <h2><span>Aplicaciones</span> de la Energía Solar</h2>
+    <p>La energía solar ya potencia casi todos los sectores de la economía moderna y el cotidiano humano.</p>
+  </div>
+  <div class="apps-grid reveal">
+    <div class="app-card"><div class="app-icon"><i class="fas fa-home"></i></div><h4>Hogares Residenciales</h4><p>Tejados con paneles que abastecen toda la demanda doméstica.</p></div>
+    <div class="app-card"><div class="app-icon"><i class="fas fa-industry"></i></div><h4>Industria y Manufactura</h4><p>Reducción de costos operativos en plantas de producción a gran escala.</p></div>
+    <div class="app-card"><div class="app-icon"><i class="fas fa-car"></i></div><h4>Movilidad Eléctrica</h4><p>Estaciones de carga solar para vehículos eléctricos y flotas de transporte.</p></div>
+    <div class="app-card"><div class="app-icon"><i class="fas fa-tint"></i></div><h4>Bombeo de Agua</h4><p>Sistemas solares para riego agrícola y abastecimiento de agua potable rural.</p></div>
+    <div class="app-card"><div class="app-icon"><i class="fas fa-satellite"></i></div><h4>Satélites y Espacio</h4><p>Paneles solares alimentan estaciones espaciales y satélites en órbita.</p></div>
+    <div class="app-card"><div class="app-icon"><i class="fas fa-wifi"></i></div><h4>Telecomunicaciones</h4><p>Torres repetidoras y antenas 5G en zonas remotas sin acceso a la red.</p></div>
+    <div class="app-card"><div class="app-icon"><i class="fas fa-hospital"></i></div><h4>Salud y Hospitales</h4><p>Suministro energético confiable para clínicas rurales y cadenas de frío de vacunas.</p></div>
+    <div class="app-card"><div class="app-icon"><i class="fas fa-school"></i></div><h4>Educación</h4><p>Escuelas con energía solar que mantienen servicios digitales en zonas sin red.</p></div>
+  </div>
+</section>
+
+<!-- DASHBOARD ESTADÍSTICO -->
+<section id="dashboard" class="section">
+  <div class="section-header reveal">
+    <span class="eyebrow">Estadísticas Globales 2024</span>
+    <h2>Dashboard <span>Solar</span> Mundial</h2>
+    <p>Cifras clave que muestran el avance imparable de la energía solar en el mundo.</p>
+  </div>
+  <div class="dashboard-grid reveal">
+    <div class="dash-card"><div class="dash-icon"><i class="fas fa-bolt"></i></div><div class="dash-value">1.6 TW</div><div class="dash-label">Capacidad Instalada Global</div><div class="dash-trend"><i class="fas fa-arrow-up"></i> +24% vs 2023</div></div>
+    <div class="dash-card"><div class="dash-icon"><i class="fas fa-dollar-sign"></i></div><div class="dash-value">$0.04</div><div class="dash-label">Costo por kWh (LCOE)</div><div class="dash-trend"><i class="fas fa-arrow-down"></i> –89% desde 2010</div></div>
+    <div class="dash-card"><div class="dash-icon"><i class="fas fa-leaf"></i></div><div class="dash-value">1.2 Gt</div><div class="dash-label">CO₂ evitado al año</div><div class="dash-trend"><i class="fas fa-arrow-up"></i> Equivale a 260M autos</div></div>
+    <div class="dash-card"><div class="dash-icon"><i class="fas fa-users"></i></div><div class="dash-value">4.9M</div><div class="dash-label">Empleos del Sector Solar</div><div class="dash-trend"><i class="fas fa-arrow-up"></i> +12% anual</div></div>
+    <div class="dash-card"><div class="dash-icon"><i class="fas fa-percentage"></i></div><div class="dash-value">23%</div><div class="dash-label">Eficiencia máx. comercial</div><div class="dash-trend"><i class="fas fa-arrow-up"></i> Lab: 47.6%</div></div>
+  </div>
+</section>
+
+<!-- ============================================================
+     DASHBOARD DE PRODUCCIÓN Y CONSUMO RENOVABLE
+============================================================ -->
+<section id="dashboard-renovable" class="section">
+  <div class="section-header reveal">
+    <span class="eyebrow">Análisis · Kaggle Dataset 1965–2022</span>
+    <h2>Dashboard de <span>Producción y Consumo</span> Renovable</h2>
+    <p>Visión integral de la producción y consumo de energía renovable a nivel mundial. Datos: wind-generation, solar-energy-consumption, hydropower-consumption, biofuel-production, installed-geothermal-capacity, share-electricity-renewables y más.</p>
+  </div>
+
+  <div class="charts-grid reveal">
+
+    <!-- GRÁFICO 1: Barras — Producción por fuente -->
+    <div class="chart-card">
+      <div class="chart-card-header">
+        <div class="ch-icon green"><i class="fas fa-chart-bar"></i></div>
+        <div>
+          <div class="ch-title">Producción de Energía Renovable por Fuente</div>
+          <div class="ch-sub">wind-generation · solar-energy-consumption · hydropower-consumption · biofuel-production · installed-geothermal-capacity — 2022 (TWh)</div>
+        </div>
+      </div>
+      <div class="chart-canvas-wrap"><canvas id="chartBar"></canvas></div>
+    </div>
+
+    <!-- GRÁFICO 2: Torta — Participación -->
+    <div class="chart-card">
+      <div class="chart-card-header">
+        <div class="ch-icon blue"><i class="fas fa-chart-pie"></i></div>
+        <div>
+          <div class="ch-title">Participación de Energías Renovables</div>
+          <div class="ch-sub">share-electricity-renewables · share-electricity-wind · share-electricity-solar · share-electricity-hydro (%)</div>
+        </div>
+      </div>
+      <div class="chart-canvas-wrap"><canvas id="chartPie"></canvas></div>
+    </div>
+
+    <!-- GRÁFICO 3: Líneas — Tendencia capacidad instalada -->
+    <div class="chart-card">
+      <div class="chart-card-header">
+        <div class="ch-icon gold"><i class="fas fa-chart-line"></i></div>
+        <div>
+          <div class="ch-title">Tendencia en la Capacidad Instalada</div>
+          <div class="ch-sub">cumulative-installed-wind-energy-capacity · installed-solar-PV-capacity · installed-geothermal-capacity (GW) 2000–2022</div>
+        </div>
+      </div>
+      <div class="chart-canvas-wrap"><canvas id="chartLine"></canvas></div>
+    </div>
+
+    <!-- GRÁFICO 4: Área — Renovable vs Convencional -->
+    <div class="chart-card">
+      <div class="chart-card-header">
+        <div class="ch-icon purple"><i class="fas fa-chart-area"></i></div>
+        <div>
+          <div class="ch-title">Consumo Renovable vs Convencional</div>
+          <div class="ch-sub">modern-renewable-energy-consumption vs energía convencional (EJ) 2000–2022</div>
+        </div>
+      </div>
+      <div class="chart-canvas-wrap"><canvas id="chartArea"></canvas></div>
+    </div>
+
+  </div>
+
+  <p class="data-source reveal">
+    Fuente de datos: <a href="https://www.kaggle.com/datasets/belayethossainds/renewable-energy-world-wide-19652022" target="_blank">Kaggle – Renewable Energy World Wide 1965–2022</a> · Valores representativos del conjunto de datos global.
+  </p>
+</section>
+
+<!-- CALCULADORA SOLAR -->
+<section id="calculadora" class="section">
+  <div class="section-header reveal">
+    <span class="eyebrow">Herramienta</span>
+    <h2><span>Calculadora</span> Solar</h2>
+    <p>Estima cuántos paneles necesitas y cuánto podrías ahorrar con energía solar en tu hogar o empresa.</p>
+  </div>
+  <div class="calc-wrap reveal">
+    <div class="calc-header">
+      <h3>☀️ Calculadora de Sistema Solar</h3>
+      <p>Introduce tus datos para obtener una estimación personalizada</p>
+    </div>
+    <div class="calc-body">
+      <div class="form-row">
+        <div class="form-group"><label>Consumo mensual promedio (kWh)</label><input type="number" id="consumo" placeholder="Ej: 350" min="0"/></div>
+        <div class="form-group"><label>Horas de sol promedio / día</label><input type="number" id="horas-sol" placeholder="Ej: 5.5" min="1" max="12" step="0.5"/></div>
+      </div>
+      <div class="form-row">
+        <div class="form-group">
+          <label>Potencia del panel (Wp)</label>
+          <select id="potencia-panel">
+            <option value="400">400 Wp – Estándar residencial</option>
+            <option value="450" selected>450 Wp – Alta eficiencia</option>
+            <option value="550">550 Wp – Industrial</option>
+            <option value="660">660 Wp – Bifacial premium</option>
+          </select>
+        </div>
+        <div class="form-group"><label>Precio de la energía ($/kWh)</label><input type="number" id="precio-kwh" placeholder="Ej: 0.18" step="0.01" min="0"/></div>
+      </div>
+      <button class="btn-calcular" onclick="calcular()">CALCULAR MI SISTEMA ☀️</button>
+      <div class="calc-result" id="calc-result">
+        <div class="result-main" id="res-paneles">0</div>
+        <div class="result-label">paneles solares necesarios</div>
+        <div class="result-detail">
+          <div class="rd-item"><div class="rd-val" id="res-potencia">0 kWp</div><div class="rd-lbl">Potencia del sistema</div></div>
+          <div class="rd-item"><div class="rd-val" id="res-ahorro">$0/mes</div><div class="rd-lbl">Ahorro mensual estimado</div></div>
+          <div class="rd-item"><div class="rd-val" id="res-co2">0 kg</div><div class="rd-lbl">CO₂ evitado / mes</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CALCULADORA RENOVABLE -->
+<section id="calc-renovable" class="section">
+  <div class="section-header reveal">
+    <span class="eyebrow">Estimación</span>
+    <h2>% de <span>Energía Renovable</span> en tu Consumo</h2>
+    <p>Ingresa tu consumo eléctrico total y descubre qué porcentaje proviene de fuentes renovables, basado en la matriz energética instalada.</p>
+  </div>
+  <div class="renov-wrap reveal">
+    <div class="renov-header">
+      <div class="renov-header-icon">🌿</div>
+      <div>
+        <h3>Calculadora de Energía Renovable</h3>
+        <p>Basada en la capacidad instalada por fuente del sistema eléctrico</p>
+      </div>
+    </div>
+    <div class="renov-body">
+      <p class="dataset-title">Conjunto de datos — Capacidades instaladas por fuente (MW)</p>
+      <div class="dataset-grid" id="dataset-grid"></div>
+      <div class="mix-bar-wrap">
+        <div class="mix-bar-label">
+          <span class="renov-lbl" id="mix-pct-renov">🌿 Renovable: —</span>
+          <span class="nrenov-lbl" id="mix-pct-nrenov">⚫ No Renovable: —</span>
+        </div>
+        <div class="mix-bar"><div class="bar-renov" id="bar-renov" style="width:0%"></div><div style="flex:1;background:linear-gradient(90deg,#95a5a6,#bdc3c7)"></div></div>
+      </div>
+      <div class="renov-input-wrap">
+        <div class="form-group">
+          <label>🔌 Consumo eléctrico total del hogar o comunidad (kWh/mes)</label>
+          <input type="number" id="consumo-renov" placeholder="Ej: 450" min="1"/>
+        </div>
+        <button class="btn-renov" onclick="calcularRenovable()">CALCULAR 🌿</button>
+      </div>
+      <div class="renov-result" id="renov-result">
+        <div class="gauge-wrap">
+          <svg class="gauge-svg" viewBox="0 0 160 160">
+            <circle cx="80" cy="80" r="65" fill="none" stroke="rgba(255,255,255,.08)" stroke-width="14"/>
+            <circle id="gauge-circle" cx="80" cy="80" r="65" fill="none" stroke="#2ecc71" stroke-width="14" stroke-linecap="round" stroke-dasharray="408.41" stroke-dashoffset="408.41" transform="rotate(-90 80 80)" style="transition:stroke-dashoffset 1.2s ease"/>
+            <text x="80" y="76" text-anchor="middle" fill="#2ecc71" font-family="'Bebas Neue',sans-serif" font-size="34" id="gauge-text">0%</text>
+            <text x="80" y="96" text-anchor="middle" fill="rgba(255,255,255,.5)" font-family="'Nunito',sans-serif" font-size="10">RENOVABLE</text>
+          </svg>
+        </div>
+        <div class="renov-cards">
+          <div class="renov-card c-green"><div class="rc-val" id="res-kwh-renov">—</div><div class="rc-lbl">kWh de fuentes renovables</div></div>
+          <div class="renov-card c-red"><div class="rc-val" id="res-kwh-nrenov">—</div><div class="rc-lbl">kWh de fuentes no renovables</div></div>
+          <div class="renov-card c-gold"><div class="rc-val" id="res-cap-renov">—</div><div class="rc-lbl">Capacidad renovable instalada (MW)</div></div>
+          <div class="renov-card c-gold"><div class="rc-val" id="res-cap-total">—</div><div class="rc-lbl">Capacidad total instalada (MW)</div></div>
+          <div class="renov-card c-green"><div class="rc-val" id="res-prop-renov">—</div><div class="rc-lbl">Proporción renovable en la red</div></div>
+          <div class="renov-card c-green"><div class="rc-val" id="res-co2-renov">—</div><div class="rc-lbl">kg CO₂ evitados / mes</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- COMPONENTES -->
+<section id="componentes" class="section">
+  <div class="section-header reveal">
+    <span class="eyebrow">Tecnología</span>
+    <h2><span>Componentes</span> de un Sistema Solar</h2>
+    <p>Cada pieza cumple un rol esencial en el ciclo de generación, conversión y distribución de la energía solar.</p>
+  </div>
+  <!-- PNELES SOLARES -->
+  <div class="comp-grid reveal">
+    <div class="comp-card"><div class="comp-card-top"><img src="/assets/imagenes/panel9.jpg" alt="Panel" loading="lazy"/></div><div class="comp-card-body"><div class="comp-number">1</div><h4>Paneles Solares (Módulos FV)</h4><p>El corazón del sistema. Conjuntos de células de silicio que convierten la radiación solar en corriente continua (DC). Vida útil: 25–30 años.</p></div></div>
+    <div class="comp-card"><div class="comp-card-top"><img src="/assets/imagenes/inversores1.webp" alt="Inversor" loading="lazy"/></div><div class="comp-card-body"><div class="comp-number">2</div><h4>Inversor Solar</h4><p>Transforma la corriente continua (DC) en corriente alterna (AC) de 110V/220V, compatible con los electrodomésticos del hogar.</p></div></div>
+    <div class="comp-card"><div class="comp-card-top"><img src="/assets/imagenes/baterias2.jpg" alt="Batería" loading="lazy"/></div><div class="comp-card-body"><div class="comp-number">3</div><h4>Sistema de Baterías</h4><p>Almacena el exceso de energía para usarla de noche o en días nublados. Tecnologías: litio, LiFePO4, plomo-ácido.</p></div></div>
+    <div class="comp-card"><div class="comp-card-top"><img src="/assets/imagenes/soportes2.webp" alt="Estructura" loading="lazy"/></div><div class="comp-card-body"><div class="comp-number">4</div><h4>Estructura de Soporte</h4><p>Marcos metálicos que orientan los paneles al ángulo óptimo para maximizar la captación solar.</p></div></div>
+    <div class="comp-card"><div class="comp-card-top"><img src="/assets/imagenes/MedidorBidireccional2.jpeg" alt="Medidor" loading="lazy"/></div><div class="comp-card-body"><div class="comp-number">5</div><h4>Medidor Bidireccional</h4><p>Registra la energía consumida y la inyectada. Permite la facturación neta (net-metering) con la empresa eléctrica.</p></div></div>
+    <div class="comp-card"><div class="comp-card-top"><img src="/assets/imagenes/monitoramento-solar.webp" alt="Monitor" loading="lazy"/></div><div class="comp-card-body"><div class="comp-number">6</div><h4>Sistema de Monitoreo</h4><p>Plataforma IoT que permite supervisar en tiempo real la producción y consumo desde el smartphone.</p></div></div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <div class="logo-text">SOLAR<span>DevsPro</span></div>
+      <p>Difundiendo el conocimiento de la energía solar para acelerar la transición energetica, hacia un planeta 100% renovable y sostenible.</p>
+      <div class="socials">
+        <a href="#"><i class="fab fa-facebook-f"></i></a><a href="#"><i class="fab fa-twitter"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a><a href="#"><i class="fab fa-youtube"></i></a>
+        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h5>Mapa del Sitio</h5>
+      <ul>
+        <li><a href="#inicio">Inicio</a></li><li><a href="#que-es">¿Qué es?</a></li>
+        <li><a href="#como-se-obtiene">¿Cómo se obtiene?</a></li><li><a href="#tipos">Tipos</a></li>
+        <li><a href="#ventajas">Ventajas</a></li><li><a href="#aplicaciones">Aplicaciones</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h5>Herramientas</h5>
+      <ul>
+        <li><a href="#dashboard">Dashboard Solar</a></li>
+        <li><a href="#dashboard-renovable">Dashboard Renovable</a></li>
+        <li><a href="#calculadora">Calculadora Solar</a></li>
+        <li><a href="#calc-renovable">Energía Renovable</a></li>
+        <li><a href="#componentes">Componentes</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h5>Contacto</h5>
+      <ul>
+        <li><a href="#"><i class="fas fa-envelope" style="margin-right:6px;color:var(--cp)"></i>info@solardevspro.com</a></li>
+        <li><a href="#"><i class="fas fa-phone" style="margin-right:6px;color:var(--cp)"></i>+57 300 000 0000</a></li>
+        <li><a href="#"><i class="fas fa-map-marker-alt" style="margin-right:6px;color:var(--cp)"></i>Cartagena, Colombia</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2026 <span>SolarDevsPro</span>. Todos los derechos reservados.</p>
+    <p>Desarrollado para un futuro renovable · Datos: <span>Kaggle / Our World in Data</span></p>
+  </div>
+</footer>
+
+<script>
+/* ---- NAVBAR ---- */
+const navbar = document.getElementById('navbar');
+window.addEventListener('scroll', () => navbar.classList.toggle('scrolled', window.scrollY > 50));
+const hamburger = document.getElementById('hamburger'), navMenu = document.getElementById('nav-menu');
+hamburger.addEventListener('click', () => navMenu.classList.toggle('open'));
+navMenu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => navMenu.classList.remove('open')));
+const navObs = new IntersectionObserver(entries => {
+  entries.forEach(e => { if(e.isIntersecting) document.querySelectorAll('.navbar-menu a').forEach(a => a.classList.toggle('active', a.getAttribute('href')==='#'+e.target.id)); });
+}, {threshold:0.3});
+document.querySelectorAll('section[id]').forEach(s => navObs.observe(s));
+
+/* ---- HERO SLIDER ---- */
+const slides=document.querySelectorAll('.hero-slide'), phrases=document.querySelectorAll('.hero-phrase'), dots=document.querySelectorAll('.hero-dot');
+let cur=0, tmr;
+function goTo(n){
+  slides[cur].classList.remove('active'); phrases[cur].classList.remove('visible'); dots[cur].classList.remove('active');
+  cur=(n+slides.length)%slides.length;
+  slides[cur].classList.add('active'); dots[cur].classList.add('active');
+  setTimeout(()=>phrases[cur].classList.add('visible'),200);
+}
+function startAuto(){tmr=setInterval(()=>goTo(cur+1),5000)}
+document.getElementById('hero-next').addEventListener('click',()=>{clearInterval(tmr);goTo(cur+1);startAuto()});
+document.getElementById('hero-prev').addEventListener('click',()=>{clearInterval(tmr);goTo(cur-1);startAuto()});
+dots.forEach(d=>d.addEventListener('click',()=>{clearInterval(tmr);goTo(+d.dataset.slide);startAuto()}));
+phrases[0].classList.add('visible'); startAuto();
+
+/* ---- SCROLL REVEAL ---- */
+const ro=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');ro.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>ro.observe(el));
+
+/* ---- CALCULADORA SOLAR ---- */
+function calcular(){
+  const consumo=parseFloat(document.getElementById('consumo').value)||0;
+  const horas=parseFloat(document.getElementById('horas-sol').value)||5;
+  const wp=parseFloat(document.getElementById('potencia-panel').value)||450;
+  const precio=parseFloat(document.getElementById('precio-kwh').value)||0.15;
+  if(consumo<=0){alert('Por favor ingresa tu consumo mensual en kWh.');return}
+  const ef=0.80, pDia=(wp/1000)*horas*ef, pMes=pDia*30;
+  const paneles=Math.ceil(consumo/pMes), kwp=(paneles*wp/1000).toFixed(2);
+  const pTotal=(paneles*pMes).toFixed(0);
+  document.getElementById('res-paneles').textContent=paneles;
+  document.getElementById('res-potencia').textContent=kwp+' kWp';
+  document.getElementById('res-ahorro').textContent='$'+(Math.min(consumo,pTotal)*precio).toFixed(2)+'/mes';
+  document.getElementById('res-co2').textContent=(Math.min(consumo,pTotal)*0.233).toFixed(1)+' kg';
+  const r=document.getElementById('calc-result'); r.classList.add('show');
+  r.scrollIntoView({behavior:'smooth',block:'nearest'});
+}
+
+/* ============================================================
+   DATASET — CAPACIDADES INSTALADAS
+============================================================ */
+const energyDataset=[
+  {nombre:'Hidroeléctrica',    capacidad:12000, renovable:true,  icono:'💧'},
+  {nombre:'Solar Fotovoltaica',capacidad:900,   renovable:true,  icono:'☀️'},
+  {nombre:'Eólica',            capacidad:700,   renovable:true,  icono:'💨'},
+  {nombre:'Biomasa',           capacidad:400,   renovable:true,  icono:'🌿'},
+  {nombre:'Geotérmica',        capacidad:80,    renovable:true,  icono:'🌋'},
+  {nombre:'Pequeñas Hídricas', capacidad:500,   renovable:true,  icono:'🏞️'},
+  {nombre:'Gas Natural',       capacidad:3200,  renovable:false, icono:'🔥'},
+  {nombre:'Carbón',            capacidad:1400,  renovable:false, icono:'⚫'},
+  {nombre:'Petróleo / Diésel', capacidad:700,   renovable:false, icono:'🛢️'},
+];
+const totalR=energyDataset.filter(d=>d.renovable).reduce((s,d)=>s+d.capacidad,0);
+const totalNR=energyDataset.filter(d=>!d.renovable).reduce((s,d)=>s+d.capacidad,0);
+const totalG=totalR+totalNR, prop=totalR/totalG;
+
+const dg=document.getElementById('dataset-grid');
+energyDataset.forEach(d=>{
+  const p=((d.capacidad/totalG)*100).toFixed(1);
+  dg.innerHTML+=`<div class="ds-card ${d.renovable?'':'no-renov'}">
+    <div class="ds-icon">${d.icono}</div>
+    <div class="ds-info">
+      <div class="ds-name">${d.nombre}</div>
+      <div class="ds-cap">${d.capacidad.toLocaleString()} MW · ${p}%</div>
+      <span class="ds-tag ${d.renovable?'renov':'no-renov'}">${d.renovable?'Renovable':'No Renovable'}</span>
+    </div></div>`;
+});
+const pR=(prop*100).toFixed(1), pNR=(100-pR).toFixed(1);
+document.getElementById('mix-pct-renov').textContent=`🌿 Renovable: ${pR}%`;
+document.getElementById('mix-pct-nrenov').textContent=`⚫ No Renovable: ${pNR}%`;
+setTimeout(()=>{document.getElementById('bar-renov').style.width=pR+'%'},400);
+
+/* ---- CALCULADORA RENOVABLE ---- */
+function calcularRenovable(){
+  const consumo=parseFloat(document.getElementById('consumo-renov').value);
+  if(!consumo||consumo<=0){alert('Por favor ingresa tu consumo eléctrico en kWh.');return}
+  const pct=prop*100, kwhR=consumo*prop, kwhNR=consumo-kwhR;
+  const co2=(kwhR*0.233).toFixed(1);
+  document.getElementById('res-kwh-renov').textContent=kwhR.toFixed(1)+' kWh';
+  document.getElementById('res-kwh-nrenov').textContent=kwhNR.toFixed(1)+' kWh';
+  document.getElementById('res-cap-renov').textContent=totalR.toLocaleString()+' MW';
+  document.getElementById('res-cap-total').textContent=totalG.toLocaleString()+' MW';
+  document.getElementById('res-prop-renov').textContent=pct.toFixed(1)+'%';
+  document.getElementById('res-co2-renov').textContent=co2+' kg';
+  const circum=2*Math.PI*65;
+  document.getElementById('gauge-circle').style.strokeDashoffset=circum-(prop*circum);
+  document.getElementById('gauge-text').textContent=pct.toFixed(1)+'%';
+  const res=document.getElementById('renov-result'); res.classList.add('show');
+  res.scrollIntoView({behavior:'smooth',block:'nearest'});
+}
+
+/* ============================================================
+   CHART.JS — 4 GRÁFICOS
+   Datos representativos del dataset Kaggle 1965-2022
+============================================================ */
+const defOpts={responsive:true,maintainAspectRatio:false,plugins:{legend:{labels:{color:'#2C3E50',font:{family:'Nunito',size:11},boxWidth:14}},tooltip:{bodyFont:{family:'Nunito'},titleFont:{family:'Nunito'}}}};
+
+/* ── 1. BARRAS: Producción por fuente (2022, TWh) ── */
+new Chart(document.getElementById('chartBar'),{
+  type:'bar',
+  data:{
+    labels:['Eólica','Solar','Hidráulica','Biocombustibles','Geotérmica'],
+    datasets:[{
+      label:'Producción 2022 (TWh)',
+      data:[2100, 1100, 4327, 652, 95],
+      backgroundColor:['#3498db','#FFD700','#2ecc71','#8e44ad','#e74c3c'],
+      borderRadius:8, borderSkipped:false
+    }]
+  },
+  options:{...defOpts, plugins:{...defOpts.plugins, legend:{display:false}},
+    scales:{
+      x:{ticks:{color:'#5d7a8a',font:{family:'Nunito',size:11}},grid:{display:false}},
+      y:{ticks:{color:'#5d7a8a',font:{family:'Nunito',size:10},callback:v=>v>=1000?v/1000+'k':v},grid:{color:'rgba(0,0,0,.06)'}}
+    }
+  }
+});
+
+/* ── 2. TORTA: Participación energías renovables (%) ── */
+new Chart(document.getElementById('chartPie'),{
+  type:'doughnut',
+  data:{
+    labels:['Hidroeléctrica','Eólica','Solar','Biomasa / Biocombustibles'],
+    datasets:[{
+      data:[15.3, 7.6, 4.0, 2.3],
+      backgroundColor:['#2ecc71','#3498db','#FFD700','#8e44ad'],
+      borderWidth:2, borderColor:'#F8F9FA', hoverOffset:8
+    }]
+  },
+  options:{...defOpts,
+    cutout:'55%',
+    plugins:{...defOpts.plugins,
+      legend:{position:'bottom',labels:{color:'#2C3E50',font:{family:'Nunito',size:11},boxWidth:14,padding:12}},
+      tooltip:{callbacks:{label:ctx=>' '+ctx.label+': '+ctx.parsed+'%'}}
+    }
+  }
+});
+
+/* ── 3. LÍNEAS: Tendencia capacidad instalada (GW) 2000–2022 ── */
+const years=['2000','2002','2004','2006','2008','2010','2012','2014','2016','2018','2020','2022'];
+new Chart(document.getElementById('chartLine'),{
+  type:'line',
+  data:{
+    labels:years,
+    datasets:[
+      {label:'Eólica (GW)',        data:[17,32,59,94,121,198,283,370,487,591,733,899], borderColor:'#3498db',backgroundColor:'rgba(52,152,219,.1)',tension:.4,pointRadius:3,fill:false},
+      {label:'Solar FV (GW)',      data:[1,1.4,2.6,5,9,40,100,181,302,480,714,1050],  borderColor:'#FFD700',backgroundColor:'rgba(255,215,0,.1)',  tension:.4,pointRadius:3,fill:false},
+      {label:'Geotérmica (GW)',    data:[8,8.4,8.9,9.8,10.7,11.7,12.8,13.9,14.9,16,17,18],borderColor:'#e74c3c',backgroundColor:'rgba(231,76,60,.1)', tension:.4,pointRadius:3,fill:false}
+    ]
+  },
+  options:{...defOpts,
+    scales:{
+      x:{ticks:{color:'#5d7a8a',font:{family:'Nunito',size:10}},grid:{color:'rgba(0,0,0,.06)'}},
+      y:{ticks:{color:'#5d7a8a',font:{family:'Nunito',size:10}},grid:{color:'rgba(0,0,0,.06)'}}
+    }
+  }
+});
+
+/* ── 4. ÁREA: Renovable vs Convencional (EJ) 2000–2022 ── */
+new Chart(document.getElementById('chartArea'),{
+  type:'line',
+  data:{
+    labels:years,
+    datasets:[
+      {label:'Energía Renovable (EJ)',    data:[56,59,63,68,74,85,99,118,137,161,185,215],
+       borderColor:'#2ecc71',backgroundColor:'rgba(46,204,113,.25)',tension:.4,pointRadius:2,fill:true},
+      {label:'Energía Convencional (EJ)', data:[345,361,383,405,426,440,450,465,455,468,465,478],
+       borderColor:'#e74c3c',backgroundColor:'rgba(231,76,60,.15)',tension:.4,pointRadius:2,fill:true}
+    ]
+  },
+  options:{...defOpts,
+    scales:{
+      x:{ticks:{color:'#5d7a8a',font:{family:'Nunito',size:10}},grid:{color:'rgba(0,0,0,.06)'}},
+      y:{ticks:{color:'#5d7a8a',font:{family:'Nunito',size:10}},grid:{color:'rgba(0,0,0,.06)'}}
+    }
+  }
+});
+</script>
+</body>
+</html>
